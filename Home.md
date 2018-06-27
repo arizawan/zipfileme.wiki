@@ -43,8 +43,8 @@ Please have a look at documentation for guides or F.A.Q before opening new issue
 
 # Demo 
 
-Demo Url : [Demo URL](http://zipfile.dashspan.com) (1MB upload limit)
+Demo Url : [Demo URL](http://zipfile.dashspan.com) (1MB upload limit)  
 Admin Panel : [Admin Panel](http://zipfile.dashspan.com/admin)
 
-`username : dashspan.me@gmail.com`
+`username : dashspan.me@gmail.com`  
 `pass : thunder32`
