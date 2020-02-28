@@ -1,5 +1,16 @@
 # Changelog
 
+## version 2.6
+
+* Added Homepage ad support
+* Added download page ad support
+* Added Metatag Update support
+* Added Page Data update support
+* Added Link monetization support
+* Added google drive support
+* Added Multiple item delete option 
+* Overall settings and performance optimization
+
 ## version 2.5.1
 
 * Fixed CDN issue
@@ -32,4 +43,3 @@
 
 ## version 1.0
  * First Release
-
